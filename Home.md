@@ -11,7 +11,7 @@ writing user guides, quick start guides, installation guides and maintenance man
 
 * Beginner API Documentation for developers.
 
-* Quick start guide- to help users understand how to get started with a product.
+* Quick start guide- To help users understand how to get started with a product.
 
 ## What I'm Looking For
 
@@ -24,5 +24,8 @@ If you're looking for well-structured, engaging, and clear consise content, let'
 ## More Work Samples
 
 <a href="https://github.com/Om-0074/Getting-Started-With-Steam/wiki">Getting Started With Steam</a>
-<a href="
+
+<a href="https://github.com/Om-0074/User-Guide-for-using-Wordpress/wiki">User Guide-for-using-Wordpress</a>
+
+<a href="https://github.com/Om-0074/How-to-Create-a-new-repository/wiki">How to Create a new repository</a>
 
