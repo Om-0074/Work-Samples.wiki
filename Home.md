@@ -7,7 +7,7 @@ writing user guides, quick start guides, installation guides and maintenance man
 
 * User Guides & Manuals – Writing step-by-step instructions for user.
 
-* Simplifying the Complex: Making complicated tech topics accessible for all audiences.
+* Simplifying the Complex technical topics.
 
 * Beginner API Documentation for developers.
 
